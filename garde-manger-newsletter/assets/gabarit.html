@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Le Garde-manger_Mercredi_Monde Japon_N03</title>
+<!-- Gabarit de référence : numéro « Mercredi · Monde » validé. Photos remplacées par des emplacements PHOTO_BASE64. -->
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --olive: #5B6B2F; --olive-l: #EEF0E2; --terra: #B5532E; --terra-l: #F6E7E0;
+  --saf: #D9A03F; --saf-l: #FAF1DE; --ink: #4A2E22; --mute: #7A6F6B; --line: #E6DED6; --cream: #FCFAF6;
+}
+body { font-family: 'Inter', sans-serif; color: var(--ink); font-size: 9.4pt; line-height: 1.5; }
+.page { width: 210mm; height: 297mm; padding: 13mm 16mm 12mm; position: relative; overflow: hidden; page-break-after: always; background: #fff; }
+.page:last-child { page-break-after: auto; }
+h1 { font-family: 'Lora', serif; font-weight: 500; font-size: 30pt; line-height: 1.08; letter-spacing: -0.3px; }
+h2 { font-family: 'Lora', serif; font-weight: 500; font-size: 18.5pt; line-height: 1.15; margin-bottom: 2.5mm; }
+h3 { font-size: 10.3pt; font-weight: 600; margin: 3.5mm 0 1.2mm; }
+p { margin-bottom: 2mm; }
+b, strong { font-weight: 600; }
+.kicker { font-size: 7.5pt; letter-spacing: 1.4px; text-transform: uppercase; color: var(--terra); font-weight: 600; margin-bottom: 1.5mm; }
+.footer { position: absolute; bottom: 8mm; left: 16mm; right: 16mm; border-top: 1px solid var(--line); padding-top: 2mm; font-size: 7.5pt; color: var(--mute); display: flex; justify-content: space-between; }
+.masthead { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid var(--olive); padding-bottom: 3mm; margin-bottom: 6mm; }
+.brand { font-family: 'Lora', serif; font-size: 14pt; font-weight: 600; color: var(--olive); }
+.brand small { font-family: 'Inter'; font-size: 7.5pt; font-weight: 500; color: var(--mute); letter-spacing: .5px; margin-left: 2mm; }
+.meta { font-size: 7.8pt; color: var(--mute); text-align: right; }
+.day { display: inline-block; background: var(--terra); color: #fff; font-size: 7.5pt; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; padding: 1mm 2.5mm; border-radius: 2px; margin-bottom: 3mm; }
+.chapo { font-family: 'Lora', serif; font-size: 11.6pt; line-height: 1.45; color: #5a4036; margin: 4mm 0 4mm; }
+.box { border-radius: 3mm; padding: 3.6mm 4.6mm; margin: 3mm 0; }
+.box.olive { background: var(--olive-l); } .box.terra { background: var(--terra-l); } .box.saf { background: var(--saf-l); }
+.box.cream { background: var(--cream); border: 1px solid var(--line); }
+.box-title { font-size: 7.4pt; letter-spacing: 1.3px; text-transform: uppercase; font-weight: 700; margin-bottom: 1.8mm; }
+.olive .box-title { color: var(--olive); } .terra .box-title { color: var(--terra); } .saf .box-title { color: #A8761F; }
+ul.dots { list-style: none; }
+ul.dots li { padding-left: 4.5mm; position: relative; margin-bottom: 1.2mm; }
+ul.dots li::before { content: ""; position: absolute; left: 0; top: 1.9mm; width: 1.7mm; height: 1.7mm; border-radius: 50%; background: var(--terra); opacity: .6; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+.photo { width: 100%; border-radius: 2.5mm; display: block; object-fit: cover; }
+.credit { font-size: 6.6pt; color: var(--mute); margin-top: .8mm; }
+.caption { font-size: 7.5pt; color: var(--mute); margin-top: 1mm; }
+.quote { font-family: 'Lora', serif; font-style: italic; font-size: 10.6pt; line-height: 1.45; border-left: 3px solid var(--saf); padding: 1mm 0 1mm 4mm; margin: 3mm 0; color: #5a4036; }
+.quiz li { margin-bottom: 1.3mm; }
+.src { font-size: 7.1pt; color: var(--mute); line-height: 1.42; }
+.src p { margin-bottom: .8mm; }
+a { color: var(--terra); text-decoration: none; }
+/* Mercredi : fiches produits */
+.grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 3.2mm; }
+.card { border: 1px solid var(--line); border-radius: 3mm; padding: 3mm 3.4mm; background: #fff; }
+.card .jp { font-family: 'Lora', serif; font-size: 13pt; font-weight: 500; line-height: 1.1; }
+.card .tag { font-size: 6.8pt; letter-spacing: 1px; text-transform: uppercase; color: var(--olive); font-weight: 700; margin: .6mm 0 1.6mm; }
+.card p { font-size: 8.1pt; line-height: 1.42; margin-bottom: 1.2mm; }
+.card p:last-child { margin-bottom: 0; }
+.card .lbl { color: var(--terra); font-weight: 600; }
+.num { display:inline-flex; width: 6mm; height: 6mm; border-radius: 50%; background: var(--ink); color: var(--saf); font-family: 'Lora'; font-size: 9pt; align-items: center; justify-content: center; margin-right: 1.6mm; vertical-align: 1px; }
+table.cmp { width: 100%; border-collapse: collapse; font-size: 8.2pt; }
+table.cmp th { text-align: left; font-size: 7pt; text-transform: uppercase; letter-spacing: .8px; color: var(--mute); font-weight: 600; padding: 1.2mm 1.5mm; border-bottom: 1.5px solid var(--ink); }
+table.cmp td { padding: 1.4mm 1.5mm; border-bottom: 1px solid var(--line); vertical-align: top; }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1 -->
+<section class="page">
+  <div class="masthead">
+    <div class="brand">Le Garde-manger<small>Connaître, choisir, goûter</small></div>
+    <div class="meta">N° 03 · Mercredi 2 décembre 2026<br>Lecture : 7 minutes</div>
+  </div>
+  <span class="day">Mercredi · Le garde-manger du monde</span>
+  <h1>Le placard japonais :<br>six bocaux pour l'umami</h1>
+  <p class="chapo">Une algue séchée, un poisson fumé jusqu'à devenir du bois, trois fermentations et un agrume pimenté. La cuisine japonaise ne repose pas sur des épices mais sur un petit placard d'une logique implacable : empiler les umamis, puis les réveiller par le sucre, le sel et l'acidité.</p>
+
+  <div class="cols" style="grid-template-columns: 1.15fr 1fr; gap:5mm; align-items:start">
+    <div>
+      <img class="photo" style="height:60mm" src="data:image/jpeg;base64,<!-- PHOTO_BASE64 -->" alt="Riz, soupe miso et légumes saumurés">
+      <div class="credit">Ichijū sansai, le repas de base : riz, soupe miso, légumes saumurés (tsukemono). Photo : Takafumi Yamashita, licence Unsplash.</div>
+    </div>
+    <div class="box olive" style="margin:0">
+      <div class="box-title">En 30 secondes</div>
+      <ul class="dots">
+        <li>Le socle est le <b>dashi</b> : kombu (glutamate) + katsuobushi (inosinate). Ensemble, l'umami perçu est environ <b>8 fois</b> plus fort [1].</li>
+        <li>Trois piliers sont fermentés par le même champignon, le <b>kōji</b> (<i>Aspergillus oryzae</i>) : miso, shoyu, mirin.</li>
+        <li>Le sucre vient du <b>mirin</b>, pas du sucre de table ; le relief vient de l'acide et du piquant (<b>yuzu kosho</b>).</li>
+        <li>Trois mots à chercher sur l'étiquette : <b>honjōzō</b> (shoyu), <b>hon-mirin</b>, <b>honkarebushi</b>.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 style="margin-top:5mm">Le placard en un coup d'œil</h3>
+  <svg viewBox="0 0 600 168" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Inter">
+    <rect x="0" y="4" width="600" height="160" rx="10" fill="#FCFAF6" stroke="#E6DED6"/>
+    <line x1="14" y1="84" x2="586" y2="84" stroke="#C9BDB3" stroke-width="3"/>
+    <line x1="14" y1="158" x2="586" y2="158" stroke="#C9BDB3" stroke-width="3"/>
+    <!-- étagère haute : bases umami -->
+    <text x="22" y="22" font-size="9" font-weight="700" fill="#5B6B2F" letter-spacing="1">LES BASES DU DASHI</text>
+    <g transform="translate(40,28)">
+      <rect x="0" y="6" width="70" height="48" rx="6" fill="#EEF0E2" stroke="#5B6B2F"/>
+      <path d="M10 40 q12 -22 26 -8 q12 10 24 -12" stroke="#3E4A20" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <text x="80" y="26" font-size="11" font-weight="600" fill="#4A2E22">Kombu</text>
+      <text x="80" y="40" font-size="8.5" fill="#7A6F6B">algue · Hokkaido</text>
+      <text x="80" y="52" font-size="8.5" fill="#5B6B2F">glutamate</text>
+    </g>
+    <g transform="translate(230,28)">
+      <rect x="0" y="6" width="70" height="48" rx="6" fill="#F6E7E0" stroke="#B5532E"/>
+      <path d="M12 40 q22 -26 46 -6 q-22 10 -46 6z" fill="#7B4A30"/>
+      <text x="80" y="26" font-size="11" font-weight="600" fill="#4A2E22">Katsuobushi</text>
+      <text x="80" y="40" font-size="8.5" fill="#7A6F6B">bonite fumée · Kyushu</text>
+      <text x="80" y="52" font-size="8.5" fill="#B5532E">inosinate</text>
+    </g>
+    <g transform="translate(420,28)">
+      <rect x="0" y="6" width="70" height="48" rx="6" fill="#FAF1DE" stroke="#D9A03F"/>
+      <circle cx="26" cy="32" r="12" fill="#E9C33A"/><path d="M38 28 q10 -10 20 -2 q-10 8 -20 2z" fill="#5B6B2F"/>
+      <text x="80" y="26" font-size="11" font-weight="600" fill="#4A2E22">Yuzu kosho</text>
+      <text x="80" y="40" font-size="8.5" fill="#7A6F6B">agrume + piment</text>
+      <text x="80" y="52" font-size="8.5" fill="#A8761F">acide · piquant</text>
+    </g>
+    <!-- étagère basse : fermentés -->
+    <text x="22" y="100" font-size="9" font-weight="700" fill="#B5532E" letter-spacing="1">LES FERMENTÉS AU KŌJI</text>
+    <g transform="translate(40,104)">
+      <rect x="6" y="2" width="56" height="48" rx="8" fill="#C89A5B"/><rect x="2" y="0" width="64" height="9" rx="3" fill="#7A6F6B"/>
+      <text x="80" y="22" font-size="11" font-weight="600" fill="#4A2E22">Miso</text>
+      <text x="80" y="36" font-size="8.5" fill="#7A6F6B">soja + kōji + sel</text>
+    </g>
+    <g transform="translate(230,104)">
+      <rect x="20" y="10" width="28" height="42" rx="5" fill="#3A2116"/><rect x="27" y="0" width="14" height="12" rx="2" fill="#B5532E"/>
+      <text x="80" y="22" font-size="11" font-weight="600" fill="#4A2E22">Shoyu</text>
+      <text x="80" y="36" font-size="8.5" fill="#7A6F6B">soja + blé + kōji</text>
+    </g>
+    <g transform="translate(420,104)">
+      <rect x="20" y="10" width="28" height="42" rx="5" fill="#D9A03F"/><rect x="27" y="0" width="14" height="12" rx="2" fill="#5B6B2F"/>
+      <text x="80" y="22" font-size="11" font-weight="600" fill="#4A2E22">Mirin</text>
+      <text x="80" y="36" font-size="8.5" fill="#7A6F6B">riz gluant + kōji</text>
+    </g>
+  </svg>
+
+  <div class="quote">Selon la tradition, le chimiste Kikunae Ikeda goûte un bouillon de kombu et s'est demandé ce qui n'était ni sucré, ni salé, ni acide, ni amer. Réponse en 1908 : le glutamate, et un mot, umami [1].</div>
+
+  <h3 style="margin-top:3mm">Au programme</h3>
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm;margin-top:1.5mm">
+    <div class="box cream" style="margin:0"><b>01 · Les six essentiels</b><p style="margin:1.2mm 0 0;font-size:8.4pt;color:var(--mute)">Ce que c'est, comment on le fait, comment le choisir.</p></div>
+    <div class="box cream" style="margin:0"><b>02 · La logique du goût</b><p style="margin:1.2mm 0 0;font-size:8.4pt;color:var(--mute)">Synergie umami, kōji, et l'équilibre sucré-salé.</p></div>
+    <div class="box cream" style="margin:0"><b>03 · Le plat et l'adresse</b><p style="margin:1.2mm 0 0;font-size:8.4pt;color:var(--mute)">Le maquereau au miso, les prix justes et l'épicerie de référence.</p></div>
+  </div>
+
+  <div class="footer"><span>Le Garde-manger · Connaître, choisir, goûter</span><span>1 / 4</span></div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page">
+  <div class="kicker">01 · Les six essentiels</div>
+  <h2>Ce qu'il y a dans les bocaux</h2>
+  <p>Chaque produit a une fonction précise. Les deux premiers bâtissent le bouillon, les trois suivants assaisonnent et fermentent, le dernier réveille. Pour chacun : ce que c'est, comment on le fait, comment le choisir.</p>
+
+  <div class="grid3">
+    <div class="card">
+      <div class="jp"><span class="num">1</span>Kombu</div>
+      <div class="tag">Laminaire séchée</div>
+      <p>Grande algue brune (<i>Saccharina japonica</i>) récoltée l'été, essentiellement à <b>Hokkaido</b>, séchée au soleil. Elle contient 1,2 à 3,4 g de glutamate pour 100 g [1].</p>
+      <p><span class="lbl">Choisir</span> : épais, vert-brun sombre. <b>Rishiri</b> pour un dashi limpide et fin, <b>ma-kombu</b> pour un bouillon doux, <b>rausu</b> pour un dashi riche mais trouble (le plus cher). La poudre blanche est du mannitol, un sucre naturel : on essuie, on ne lave pas.</p>
+    </div>
+    <div class="card">
+      <div class="jp"><span class="num">2</span>Katsuobushi</div>
+      <div class="tag">Bonite fumée et moisie</div>
+      <p>Filets de bonite (listao) cuits 60 à 90 min à 80 °C, désarêtés, puis fumés et séchés <b>10 à 20 fois</b>. Pour le <b>honkarebushi</b>, on ensemence au moins deux fois une moisissure qui assèche et affine : 60 à 80 jours au total [2].</p>
+      <p><span class="lbl">Choisir</span> : copeaux roses, fins et secs, odeur fumée nette. Le bloc entier, à râper soi-même, est le sommet. Depuis 2016, une usine japonaise en produit à <b>Concarneau</b> [5].</p>
+    </div>
+    <div class="card">
+      <div class="jp"><span class="num">3</span>Miso</div>
+      <div class="tag">Pâte de soja fermentée</div>
+      <p>Soja cuit, sel et kōji de riz (<b>kome</b>), d'orge (<b>mugi</b>) ou de soja seul (<b>mame</b>, dont le Hatchō, produit seulement autour d'Aichi). Affinage de quelques jours à deux ans : plus il est long, plus le miso fonce [2].</p>
+      <p><span class="lbl">Choisir</span> : shiro (blanc, doux, Kyoto) pour les sauces, aka (rouge, salé, puissant) pour les mijotés. Lisez la liste : soja, céréale, sel, sans alcool ajouté ni glutamate.</p>
+    </div>
+    <div class="card">
+      <div class="jp"><span class="num">4</span>Shoyu</div>
+      <div class="tag">Sauce de soja</div>
+      <p>Soja et blé torréfié ensemencés de kōji, puis fermentés en saumure (moromi) plusieurs mois et pressés. Le <b>koikuchi</b> fait environ 80 % de la production, l'<b>usukuchi</b> (Kansai) 10 % : plus clair mais plus salé [3].</p>
+      <p><span class="lbl">Choisir</span> : la mention <b>honjōzō</b> (brassage naturel) ; fuyez « sauce soja » à base de protéines hydrolysées et de caramel. Le <b>tamari</b>, presque sans blé, vient du Tōkai.</p>
+    </div>
+    <div class="card">
+      <div class="jp"><span class="num">5</span>Mirin</div>
+      <div class="tag">Vin de riz doux</div>
+      <p>Riz gluant, kōji et shōchū macèrent 30 à 60 jours : le kōji transforme l'amidon en sucres, l'alcool les protège. Le <b>hon-mirin</b> titre environ <b>14 %</b> [4].</p>
+      <p><span class="lbl">Choisir</span> : « hon-mirin », riz gluant et shōchū en tête de liste. Le <b>mirin-fū</b> est un assaisonnement de glucose et d'arômes, presque sans alcool : il sucre, sans la profondeur.</p>
+    </div>
+    <div class="card">
+      <div class="jp"><span class="num">6</span>Yuzu kosho</div>
+      <div class="tag">Pâte d'agrume pimentée</div>
+      <p>Zeste de yuzu, piment et sel broyés puis laissés fermenter. Né à Kyushu (Hita, Ōita) : « kosho » y désigne le piment, pas le poivre. Vert avec piment vert, orange avec piment rouge.</p>
+      <p><span class="lbl">Choisir</span> : en petit pot au frais, zeste en tête de liste, couleur vive. Une pointe suffit.</p>
+    </div>
+  </div>
+
+  <div class="cols" style="grid-template-columns: 1fr 1fr; gap:5mm; margin-top:4mm; align-items:start">
+    <div>
+      <img class="photo" style="height:78mm" src="data:image/jpeg;base64,<!-- PHOTO_BASE64 -->" alt="Soupe miso au tofu et wakame">
+      <div class="credit">Misoshiru : dashi, miso délayé hors du feu, tofu et wakame. Photo : note thanun, licence Unsplash.</div>
+    </div>
+    <div>
+      <img class="photo" style="height:78mm" src="data:image/jpeg;base64,<!-- PHOTO_BASE64 -->" alt="Sauce de soja versée dans un bol">
+      <div class="credit">Un bon shoyu est brun-rouge à contre-jour, jamais noir opaque. Photo : Caroline Attwood, licence Unsplash.</div>
+    </div>
+  </div>
+
+  <div class="footer"><span>Le Garde-manger · Connaître, choisir, goûter</span><span>2 / 4</span></div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page">
+  <div class="kicker">02 · La logique du goût</div>
+  <h2>Empiler les umamis, puis tout équilibrer</h2>
+  <p>Là où l'Inde torréfie des épices et le Mexique joue sur le piment, le Japon construit son goût sur l'<b>umami en couches</b>. En 1913, Kodama, élève d'Ikeda, trouve dans le katsuobushi l'<b>inosinate</b> ; en 1957, Kuninaka montre que le <b>guanylate</b> (celui du shiitake séché) est lui aussi umami [1]. Ces nucléotides, mêlés au glutamate, ne s'additionnent pas : ils se multiplient.</p>
+
+  <svg viewBox="0 0 600 150" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Inter">
+    <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#C9BDB3"/></marker></defs>
+    <g transform="translate(0,8)">
+      <rect width="150" height="96" rx="10" fill="#EEF0E2"/>
+      <text x="75" y="24" text-anchor="middle" font-size="11.5" font-weight="600" fill="#4A2E22">Kombu</text>
+      <text x="75" y="42" text-anchor="middle" font-size="9" fill="#7A6F6B">1 h dans l'eau à 60 °C</text>
+      <text x="75" y="70" text-anchor="middle" font-family="Lora" font-size="15" fill="#5B6B2F">glutamate</text>
+      <text x="75" y="86" text-anchor="middle" font-size="8.5" fill="#7A6F6B">umami « 1 »</text>
+    </g>
+    <text x="172" y="64" text-anchor="middle" font-size="26" fill="#B5532E">+</text>
+    <g transform="translate(194,8)">
+      <rect width="150" height="96" rx="10" fill="#F6E7E0"/>
+      <text x="75" y="24" text-anchor="middle" font-size="11.5" font-weight="600" fill="#4A2E22">Katsuobushi</text>
+      <text x="75" y="42" text-anchor="middle" font-size="9" fill="#7A6F6B">à l'ébullition, retiré aussitôt</text>
+      <text x="75" y="70" text-anchor="middle" font-family="Lora" font-size="15" fill="#B5532E">inosinate</text>
+      <text x="75" y="86" text-anchor="middle" font-size="8.5" fill="#7A6F6B">faible seul</text>
+    </g>
+    <line x1="350" y1="56" x2="388" y2="56" stroke="#C9BDB3" stroke-width="2.5" marker-end="url(#ar)"/>
+    <g transform="translate(394,8)">
+      <rect width="206" height="96" rx="10" fill="#4A2E22"/>
+      <text x="103" y="24" text-anchor="middle" font-size="11.5" font-weight="600" fill="#fff">Ichiban dashi</text>
+      <text x="103" y="66" text-anchor="middle" font-family="Lora" font-size="32" fill="#D9A03F">× 8</text>
+      <text x="103" y="86" text-anchor="middle" font-size="8.5" fill="#F6E7E0">umami perçu chez l'humain (env.)</text>
+    </g>
+    <text x="300" y="132" text-anchor="middle" font-size="9.5" fill="#7A6F6B" font-style="italic">Même logique en version végétale : kombu + shiitake séché (guanylate), le dashi des temples bouddhistes.</text>
+  </svg>
+
+  <h3>Le kōji, fil rouge du placard</h3>
+  <p><i>Aspergillus oryzae</i> est cultivé sur riz, orge ou soja cuits. Ses enzymes découpent les protéines en acides aminés (umami du miso et du shoyu) et l'amidon en sucres (douceur du mirin, base du saké). Un même champignon, trois produits : c'est ce qui rend le placard si cohérent, et si facile à associer.</p>
+
+  <table class="cmp" style="margin-top:1mm">
+    <tr><th style="width:24%">Saveur</th><th style="width:34%">Qui l'apporte</th><th>Le geste</th></tr>
+    <tr><td><b>Umami</b></td><td>dashi, miso, shoyu, katsuobushi</td><td>Le fond de tout : bouillon, mijoté, assaisonnement.</td></tr>
+    <tr><td><b>Salé</b></td><td>shoyu, miso, sel</td><td>Jamais seul : toujours porteur d'umami.</td></tr>
+    <tr><td><b>Sucré</b></td><td>mirin, saké</td><td>Arrondit, laque, retient les morceaux pendant la cuisson.</td></tr>
+    <tr><td><b>Acide et piquant</b></td><td>yuzu, vinaigre de riz, yuzu kosho, gingembre</td><td>À la fin ou à table, pour relancer.</td></tr>
+  </table>
+  <p class="caption">Le trio shoyu - mirin - saké, souvent à parts égales, est la base des laquages teriyaki, des mijotés (nimono) et des sauces de nouilles.</p>
+
+  <div class="box terra" style="margin-top:3mm">
+    <div class="box-title">Reconnaître la qualité</div>
+    <ul class="dots" style="font-size:8.6pt">
+      <li><b>Shoyu</b> : à contre-jour, brun-rouge translucide ; au nez, pain grillé et fruits secs. Une odeur chimique ou une couleur noire opaque signent souvent un produit hydrolysé et coloré au caramel.</li>
+      <li><b>Mirin</b> : le piège le plus courant. Une bouteille à quelques euros le litre, sans alcool sur l'étiquette, est un mirin-fū.</li>
+      <li><b>Miso</b> : non pasteurisé (« nama »), il continue de vivre : un sachet qui gonfle n'est pas un défaut. Au goût, salé puis long et rond ; un miso plat ou acide a mal vieilli.</li>
+      <li><b>Kombu</b> : le voile blanc est normal (mannitol) ; des taches vertes ou une odeur de moisi ne le sont pas.</li>
+      <li><b>Katsuobushi</b> : copeaux rosés et souples, odeur de fumée franche. Gris, mous ou rances : périmés. Les « dashi » en poudre contiennent souvent sel, sucre et glutamate ajouté : lisez la liste.</li>
+    </ul>
+  </div>
+
+  <div class="box olive" style="margin-top:3mm">
+    <div class="box-title">Le geste : un ichiban dashi en 3 temps</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm;font-size:8.4pt">
+      <p style="margin:0"><b>1. Infuser.</b> Un carré de kombu essuyé (ordre de grandeur : 10 à 20 g par litre) dans l'eau, environ 1 h vers 60 °C, ou une nuit au froid [1].</p>
+      <p style="margin:0"><b>2. Ne pas bouillir le kombu.</b> On le retire avant l'ébullition : au-delà, il libère amertume et viscosité.</p>
+      <p style="margin:0"><b>3. Copeaux, puis filtrer.</b> Une grosse poignée de katsuobushi au frémissement, feu coupé, quelques minutes, puis on filtre sans presser.</p>
+    </div>
+  </div>
+
+  <div class="footer"><span>Le Garde-manger · Connaître, choisir, goûter</span><span>3 / 4</span></div>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page">
+  <div class="kicker">03 · Le plat et l'adresse</div>
+  <h2>Saba no misoni : tout le placard dans une casserole</h2>
+  <div class="cols" style="grid-template-columns: 1.1fr 1fr; gap:5mm">
+    <div>
+      <p>Le maquereau mijoté au miso est un classique de la cuisine familiale, et le maquereau est gras et savoureux en hiver. Les filets cuisent 10 à 15 minutes sous un couvercle posé à même le liquide (otoshibuta) dans du dashi (ou de l'eau), du saké, du <b>mirin</b>, un peu de sucre et du gingembre ; le <b>miso</b> est délayé dans la sauce, qu'on réduit jusqu'à la laquer. Le gingembre et le miso neutralisent l'odeur du poisson, le mirin donne le brillant.</p>
+      <p>À table, une pointe de <b>yuzu kosho</b> réveille le gras. <a href="https://www.justonecookbook.com/saba-misoni-simmered-mackerel-in-miso-sauce/">Recette pas à pas (Just One Cookbook)</a></p>
+    </div>
+    <div class="box olive" style="margin:0">
+      <div class="box-title">Accords</div>
+      <p style="margin-bottom:1.5mm;font-size:8.6pt"><b>Le placard aime</b> : le gras des poissons bleus (maquereau, sardine), les champignons, le sésame, le gingembre, les agrumes, le beurre (le miso-beurre fonctionne très bien sur une Saint-Jacques), les légumes racines d'hiver.</p>
+      <p style="margin:0;font-size:8.6pt"><b>Côté vin</b> : un <b>Chablis</b> village. Son acidité tranchante et ses notes salines, iodées, prolongent le dashi et coupent le gras du maquereau ; un 2022, plus ample, tient mieux face au miso qu'un 2021 plus tendu.</p>
+    </div>
+  </div>
+
+  <h3>Où l'acheter, et à quel prix</h3>
+  <svg viewBox="0 0 600 92" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="Inter">
+    <g font-size="9.5" fill="#4A2E22">
+      <text x="0" y="14" font-weight="700" fill="#5B6B2F" font-size="8.5" letter-spacing="1">LE BON CHOIX</text>
+      <text x="320" y="14" font-weight="700" fill="#B5532E" font-size="8.5" letter-spacing="1">LE PIÈGE</text>
+      <rect x="0" y="22" width="270" height="26" rx="6" fill="#EEF0E2"/><text x="10" y="39"><tspan font-weight="600">Hon-mirin</tspan> artisanal : ~20 à 45 €/L</text>
+      <rect x="320" y="22" width="280" height="26" rx="6" fill="#F6E7E0"/><text x="330" y="39"><tspan font-weight="600">Mirin-fū</tspan> : quelques €/L</text>
+      <rect x="0" y="56" width="270" height="26" rx="6" fill="#EEF0E2"/><text x="10" y="73"><tspan font-weight="600">Kombu rishiri</tspan> : ~7 € les 40 g (~180 €/kg)</text>
+      <rect x="320" y="56" width="280" height="26" rx="6" fill="#F6E7E0"/><text x="330" y="73"><tspan font-weight="600">« Dashi » en poudre</tspan> : sel, sucre, exhausteur</text>
+    </g>
+  </svg>
+  <div class="box saf" style="margin-top:1.5mm">
+    <ul class="dots" style="font-size:8.6pt">
+      <li><b>Kioko</b>, 46 rue des Petits-Champs, 2<sup>e</sup> (mardi au dimanche, fermé le lundi) : l'épicerie japonaise de référence du quartier Sainte-Anne, du shoyu de tous les jours aux misos régionaux [6].</li>
+      <li><b>Workshop Issé</b>, 11 rue Saint-Augustin, 2<sup>e</sup> (11 h - 19 h, fermé le dimanche) : l'épicerie fine, pour les shoyus artisanaux, le hon-mirin, le saké et le shōchū [6].</li>
+      <li><b>En ligne</b> : Nishikidori (boutique aussi au 6 rue Villédo, 1<sup>er</sup>), par exemple hon-mirin Kankyo Shuzou vieilli 2 ans à 22,20 € les 50 cl [6].</li>
+    </ul>
+  </div>
+
+  <div class="box cream" style="margin-top:2mm">
+    <div class="box-title" style="color:var(--terra)">Commencer son placard : l'ordre d'achat</div>
+    <p style="margin:0;font-size:8.5pt"><b>1.</b> Un shoyu honjōzō koikuchi (le couteau suisse). <b>2.</b> Un hon-mirin. <b>3.</b> Un kombu rishiri et un sachet de katsuobushi, pour le dashi. <b>4.</b> Un miso de riz non pasteurisé, au frais. <b>5.</b> Un petit pot de yuzu kosho. Tout se garde plusieurs mois ; le miso et le yuzu kosho au réfrigérateur, le katsuobushi bien fermé à l'abri de l'humidité.</p>
+  </div>
+
+  <div class="box terra" style="margin-top:2mm">
+    <div class="box-title">Vrai ou faux ?</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:4mm">
+      <ol class="quiz" style="padding-left:4mm;font-size:8.4pt">
+        <li>Il faut laver le kombu pour retirer la poudre blanche.</li>
+        <li>L'usukuchi, plus clair, est moins salé que le koikuchi.</li>
+        <li>Le hon-mirin contient de l'alcool.</li>
+        <li>Le « kosho » de yuzu kosho est du poivre noir.</li>
+      </ol>
+      <p style="margin:0;font-size:7.8pt;color:var(--mute)"><b>Réponses :</b> 1. Faux, c'est du mannitol, porteur de goût : on essuie. 2. Faux, il est environ 10 % plus salé. 3. Vrai, environ 14 %. 4. Faux, à Kyushu « kosho » désigne le piment.</p>
+    </div>
+  </div>
+
+  <div class="src" style="margin-top:3mm">
+    <div class="box-title" style="color:var(--mute);margin-bottom:1mm">Sources</div>
+    <p>[1] Kurihara K. (2015). Umami the fifth basic taste: history of studies on receptor mechanisms and role as a food flavor. <i>BioMed Research International</i> (Ikeda 1908, Kodama 1913, Kuninaka, synergie, teneurs du kombu, dashi). [2] Ministère japonais de l'Agriculture (MAFF), <i>Traditional Foods in Japan</i> : katsuobushi ; shoyu et miso. [3] Japan Soy Sauce Brewers' Association, « Types and how to use them ». [4] Nippon.com, « Mirin » (hon-mirin, mirin-fū). [5] Pen Online, « A Japanese factory producing dried bonito in the heart of Brittany » (Makurazaki, Concarneau, 2016). [6] Kioko, page magasin ; Le Fooding, fiche Issé Workshop ; Nishikidori, fiches produits (prix relevés le 02/12/2026).</p>
+  </div>
+
+  <div class="footer"><span>Demain, jeudi : siphon ou espuma, la science des mousses</span><span>4 / 4</span></div>
+</section>
+
+</body>
+</html>
